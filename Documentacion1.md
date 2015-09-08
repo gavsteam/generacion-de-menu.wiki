@@ -17,7 +17,7 @@
 ![]():
 ***
 ###4.1 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
-![](http://www.radiopeninsular.com/wp-content/uploads/2015/07/Los-gatos-nos-ignoran-1.jpg):
+![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11209677_10206461930100268_6287732766202120076_n.jpg?oh=d165f6d2b8e0080ebab5b3b42fa56696&oe=5679AF99&__gda__=1449092444_da3c4a04620edf6ff5de8ede725d226a):
 
 ###4.1 DIAGRAMA DE MODELO ENTIDAD RELACION
 ![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11954782_1656963344590371_1133419356086975102_n.jpg?oh=c2ca81641ae77d26357d54326bc5e2c1&oe=56668D60&__gda__=1453908183_46e04a66044efe4b332686d7471f8022):
