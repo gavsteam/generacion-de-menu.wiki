@@ -5,9 +5,9 @@
 >En este documento  de plan de trabajo para desarrollar el sistema Generación de Menú de la Empresa Pollos Kingdom, implementaremos la metodología de trabajo Scrum.
 ***
 ###2. EQUIPO DE TRABAJO
-*DESARROLLADORES: Vivian Paye,Abiagil Quelca,Gabriela Hurtado,Alfredo Paucara
-*SCRUM MASTER:    Gabriela Hurtado
-*PRODUCTOWNER:    Alfredo Paucara 
+2.1 DESARROLLADORES: Vivian Paye,Abiagil Quelca,Gabriela Hurtado,Alfredo Paucara
+2.2 SCRUM MASTER:    Gabriela Hurtado
+2.3 PRODUCTOWNER:    Alfredo Paucara 
 ***
 ###3. REQUERIMIENTOS
 ###3.1 HISTORIAS DE USUARIO/CRITERIO DE ACEPTACION
