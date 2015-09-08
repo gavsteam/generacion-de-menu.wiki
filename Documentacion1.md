@@ -17,7 +17,7 @@
 ![]():
 ***
 ###4.1 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
-![](C:\Users\Vivian\Pictures\imagenes fotos):
+![](https://www.google.com.bo/search?q=gatos&biw=1304&bih=707&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMI1dLJ_7roxwIVip6ACh0Eog9n#imgrc=oXApQTTjc3rOqM%3A):
 
 ###4.1 DIAGRAMA DE MODELO ENTIDAD RELACION
 ![]():
