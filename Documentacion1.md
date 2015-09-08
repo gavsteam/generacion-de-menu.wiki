@@ -17,7 +17,7 @@
 ![]():
 ***
 ###4.1 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
-![](https://www.google.com.bo/search?q=gatos&biw=1304&bih=707&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMI1dLJ_7roxwIVip6ACh0Eog9n#imgrc=oXApQTTjc3rOqM%3A):
+![](http://www.radiopeninsular.com/wp-content/uploads/2015/07/Los-gatos-nos-ignoran-1.jpg):
 
 ###4.1 DIAGRAMA DE MODELO ENTIDAD RELACION
 ![]():
