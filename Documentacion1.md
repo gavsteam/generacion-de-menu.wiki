@@ -23,7 +23,7 @@
 ![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xaf1/v/t1.0-9/11954782_1656963344590371_1133419356086975102_n.jpg?oh=c2ca81641ae77d26357d54326bc5e2c1&oe=56668D60&__gda__=1453908183_46e04a66044efe4b332686d7471f8022):
 
 ###4.1 DISEÑO DE INTERFAZ
-![](https://drive.google.com/drive/folders/0B9bNT1uQjCDwa2FPdWkzaGRReUk):
+![](https://fbcdn-photos-h-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-0/q84/p480x480/11061961_864165193661201_7440006049817471036_n.jpg?oh=d5c139426968e763cf421219fdc2eb33&oe=56A7CD31&__gda__=1450882312_60c7b9d811a197492f029dc7677cf017):
 
 ***
 ###5.  HERRAMIENTAS
