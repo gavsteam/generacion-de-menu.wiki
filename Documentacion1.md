@@ -14,9 +14,17 @@
 ***
 ###4. DISEÑO
 ###4.1 DIAGRAMA DE CASOS DE USO
+![]():
+***
 ###4.1 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
+![](C:\Users\Vivian\Pictures\imagenes fotos):
+
 ###4.1 DIAGRAMA DE MODELO ENTIDAD RELACION
+![]():
+
 ###4.1 DISEÑO DE INTERFAZ
+![]():
+
 ***
 ###5.  HERRAMIENTAS
 ###5.1 REPOSITORIO
