@@ -25,8 +25,8 @@
 ###4.1 DISEÑO DE INTERFAZ
 
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/11150774_10206461957140944_2473941440754954530_n.jpg?oh=ed551dd68e37932773b7cf6db822acde&oe=56A7FA93):
-![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xat1/v/t1.0-9/10423752_10206461956660932_6404266562302213784_n.jpg?oh=4df3723895de6ed71e53aa66e9be96ff&oe=566C70D2&__gda__=1453533712_3f3efdc664bca8c22e6c6e29631e118e):
-![](https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xft1/v/t1.0-9/11259800_10206461956700933_4278340095228938225_n.jpg?oh=af5609f04d34d618b142e8dd6fe58609&oe=56619D10&__gda__=1450253282_e17f3eb8294cf410c87edd17b516f4a2):
+![](https://fbcdn-photos-f-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-0/p370x247/11953285_10206461991541804_3254013307790648298_n.jpg?oh=b894c7b7baf86e92669cc98d3f1c58c9&oe=5676246D&__gda__=1450037908_9d981c6375854576c2f2d39afb2aca69):
+![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t1.0-9/11986475_10206461991581805_131799660969240796_n.jpg?oh=321518e7144a977824d6826918cdba1d&oe=56A6BFA2):
 
 ***
 ###5.  HERRAMIENTAS
