@@ -37,11 +37,16 @@
 
 ***
 ###5.  HERRAMIENTAS
->SqlServer2012
->Visual Studio 2013 (Windows Form)
->Embarcadero
->Trello
->GitHub
+>SqlServer2012.
+
+>Visual Studio 2013 (Windows Form).
+
+>Embarcadero.
+
+>Trello.
+
+>GitHub.
+
 >Balsamiq Mockups 3
 
 ###5.1 REPOSITORIO
