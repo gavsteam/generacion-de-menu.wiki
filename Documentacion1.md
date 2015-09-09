@@ -17,7 +17,7 @@
 ***
 ###3. REQUERIMIENTOS
 ###3.1 HISTORIAS DE USUARIO/CRITERIO DE ACEPTACION
-##(https://trello.com/b/mZoyOehB/sistema-de-menu-kingdom):
+#https://trello.com/b/mZoyOehB/sistema-de-menu-kingdom
 ***
 ###4. DISEÑO
 ###4.1 DIAGRAMA DE CASOS DE USO
