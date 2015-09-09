@@ -2,11 +2,11 @@
 ##GENERACION DE MENU
 ***
 ###1. INTRODUCCION
->La materia Taller de Base de Datos del de la Universidad Adventista de Bolivia se propuso la necesidad elaborar Sistemas de Información para administración de los servicios de la franquicia de comida rápida Pollos Kingodom en su sucursal de la ciudad de Cochabamba. Desde el comienzo  se tuvo la idea clara de que dentro del proyecto se debía incluir todos los aspectos que se verán dentro de la materia durante el semestre aportando así cada grupo un módulo de sistema para la franquicia.
+>La materia Taller de Base de Datos de la Universidad Adventista de Bolivia se propuso la necesidad elaborar Sistemas de Información para administración de los servicios de la franquicia de comida rápida Pollos Kingdom en su sucursal de la ciudad de Cochabamba. Desde el comienzo  se tuvo la idea clara de que dentro del proyecto se debía incluir todos los aspectos que se verán dentro de la materia durante el semestre aportando así cada grupo un módulo de sistema para la franquicia.
 
 >En el presente proyecto se tomará como caso de estudio el proceso que se realiza para la generación de menús. En la problemática se encuentra la creación de menús de acuerdo al administrador de la empresa Kingdom como así también del cliente que desea variedad y no solo lo que está en el mostrador del restaurant.
 
->El Equipo de Trabajo “GAVS TEAM”, para elaboración del proyecto, utilizará la Metodología de desarrollo Ágil “SCRUM”, con la que en el menos tiempo posible y la colaboración de todos sus integrantes se entregará un Sistema que le permita tener un mejor control de los Menús a los Administradores de Pollos Kindgom.
+>El Equipo de Trabajo “GAVS TEAM”, para elaboración del proyecto, utilizará la Metodología de desarrollo Ágil “SCRUM”, con la que en el menos tiempo posible y la colaboración de todos sus integrantes se entregará un Sistema que le permita tener un mejor control de los Menús a los Administradores de Pollos Kingdom.
 
 .
 ***
