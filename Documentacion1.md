@@ -22,7 +22,7 @@
 ###3.1 HISTORIAS DE USUARIO/CRITERIO DE ACEPTACION
 >https://trello.com/b/mZoyOehB/sistema-de-menu-kingdom
 
-4. DISEÑO
+###4. DISEÑO
 ###4.1 DIAGRAMA DE CASOS DE USO
 ![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xla1/v/t1.0-9/12039441_10206529045938122_1666805311000149067_n.jpg?oh=8ff9776533c58deecb1f04ab58f58cbb&oe=569EB45F&__gda__=1454002313_ac8d49566c292460f1128a32fd253f25):
 
