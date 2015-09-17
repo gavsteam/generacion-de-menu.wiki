@@ -40,15 +40,23 @@
 #SqlServer2012
 >SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) de Microsoft que está diseñado para el entorno empresarial. SQL Server se ejecuta en T-SQL (Transact -SQL), un conjunto de extensiones de programación de Sybase y Microsoft que añaden varias características a SQL estándar, incluyendo control de transacciones, excepción y manejo de errores, procesamiento fila, así como variables declaradas.
 
->Visual Studio 2013 (Windows Form).
+#Visual Studio 2013 (Windows Form).
+<Microsoft Visual Studio es un entorno (IDE, por sus siglas en inglés) para sistemas operativos Windows. Soporta múltiples lenguajes de programación tales como C++, C#, Visual Basic .NET, F#, Java, Python, Ruby, PHP; al igual que entornos de desarrollo web como ASP.NET MVC, Django, etc., a lo cual sumarle las nuevas capacidades online bajo Windows Azure en forma del editor Monaco.
+
+<Visual Studio permite a los desarrolladores crear aplicaciones, sitios y aplicaciones web, así como servicios web en cualquier entorno que soporte la plataforma .NET (a partir de la versión .NET 2002). Así se pueden crear aplicaciones que se comuniquen entre estaciones de trabajo, páginas web, dispositivos móviles, dispositivos embebidos, consolas, etc.
 
 >Embarcadero.
 
->Trello.
+#Trello.
+<Trello,es un nuevo sistema creado para facilitar el trabajo y la colaboración entre miembros de un mismo grupo.
 
->GitHub.
+<La idea es permitir que cualquier líder vea lo que está haciendo su equipo en un momento determinado, ofreciendo para ello un panel de información bastante completo e intuitivo.
 
->Balsamiq Mockups 3
+#GitHub.
+<GitHub es una forja (plataforma de desarrollo colaborativo) para alojar proyectos utilizando el sistema de control de versiones Git. Utiliza el framework Ruby on Rails por GitHub, Inc. (anteriormente conocida como Logical Awesome). Desde enero de 2010, GitHub opera bajo el nombre de GitHub, Inc. El código se almacena de forma pública, aunque también se puede hacer de forma privada, creando una cuenta de pago.
+
+#Balsamiq Mockups 3
+<Balsamiq Mockups es una aplicación desarrollada con Flex y Adobe Air. La idea de ésta herramienta es facilitarnos el trabajo de armado de prototipos de nuestras páginas web (aunque podría usarse también para aplicaciones de escritorio sin mayor problema)
 
 ###5.1 REPOSITORIO
 >GitHub
