@@ -11,25 +11,25 @@
 .
 ***
 #2. EQUIPO DE TRABAJO
-2.1 DESARROLLADORES: Vivian Paye,Abiagil Quelca,Gabriela Hurtado,Alfredo Paucara
-2.2 SCRUM MASTER:    Gabriela Hurtado
-2.3 PRODUCTOWNER:    Alfredo Paucara 
+<2.1 DESARROLLADORES: Vivian Paye,Abiagil Quelca,Gabriela Hurtado,Alfredo Paucara
+<2.2 SCRUM MASTER:    Gabriela Hurtado
+<2.3 PRODUCTOWNER:    Alfredo Paucara 
 ***
 ##3. REQUERIMIENTOS
 ###3.1 HISTORIAS DE USUARIO/CRITERIO DE ACEPTACION
 >https://trello.com/b/mZoyOehB/sistema-de-menu-kingdom
 ***
 4. DISEÑO
-##4.1 DIAGRAMA DE CASOS DE USO
+###4.1 DIAGRAMA DE CASOS DE USO
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpl1/v/t1.0-9/11988720_10206461981661557_3864853581092842909_n.jpg?oh=ed76bc0572b39ef38ffda4750d884441&oe=56A45C21):
 ***
-###4.1 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
+###4.2 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
 ![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11209677_10206461930100268_6287732766202120076_n.jpg?oh=d165f6d2b8e0080ebab5b3b42fa56696&oe=5679AF99&__gda__=1449092444_da3c4a04620edf6ff5de8ede725d226a):
 
-##4.1 DIAGRAMA DE MODELO ENTIDAD RELACION
+###4.3 DIAGRAMA DE MODELO ENTIDAD RELACION
 ![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xlf1/v/t1.0-9/p235x165/11990599_10206461946620681_8660119093010167896_n.jpg?oh=8a033a269ba03db8b1cfaaae4d637b58&oe=5666B143&__gda__=1450803935_02156b97908f7132af4ba38470d6ba9f):
 
-###4.1 DISEÑO DE INTERFAZ
+###4.4 DISEÑO DE INTERFAZ
 
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/11150774_10206461957140944_2473941440754954530_n.jpg?oh=ed551dd68e37932773b7cf6db822acde&oe=56A7FA93):
 ![](https://fbcdn-photos-f-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-0/p370x247/11953285_10206461991541804_3254013307790648298_n.jpg?oh=b894c7b7baf86e92669cc98d3f1c58c9&oe=5676246D&__gda__=1450037908_9d981c6375854576c2f2d39afb2aca69):
@@ -43,7 +43,8 @@
 ###Visual Studio 2013 (Windows Form).
 <Microsoft Visual Studio es un entorno (IDE, por sus siglas en inglés) para sistemas operativos Windows. Soporta múltiples lenguajes de programación tales como C++, C#, Visual Basic .NET, F#, Java, Python, Ruby, PHP; al igual que entornos de desarrollo web como ASP.NET MVC, Django, etc., a lo cual sumarle las nuevas capacidades online bajo Windows Azure en forma del editor Monaco.
 
-##Visual Studio permite a los desarrolladores crear aplicaciones, sitios y aplicaciones web, así como servicios web en cualquier entorno que soporte la plataforma .NET (a partir de la versión .NET 2002). Así se pueden crear aplicaciones que se comuniquen entre estaciones de trabajo, páginas web, dispositivos móviles, dispositivos embebidos, consolas, etc.
+###Visual Studio 
+<Permite a los desarrolladores crear aplicaciones, sitios y aplicaciones web, así como servicios web en cualquier entorno que soporte la plataforma .NET (a partir de la versión .NET 2002). Así se pueden crear aplicaciones que se comuniquen entre estaciones de trabajo, páginas web, dispositivos móviles, dispositivos embebidos, consolas, etc.
 
 ###Embarcadero.
 
