@@ -34,9 +34,10 @@
 
 ###4.4 DISEÑO DE INTERFAZ
 
-![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/11150774_10206461957140944_2473941440754954530_n.jpg?oh=ed551dd68e37932773b7cf6db822acde&oe=56A7FA93):
-![](https://fbcdn-photos-f-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-0/p370x247/11953285_10206461991541804_3254013307790648298_n.jpg?oh=b894c7b7baf86e92669cc98d3f1c58c9&oe=5676246D&__gda__=1450037908_9d981c6375854576c2f2d39afb2aca69):
-![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t1.0-9/11986475_10206461991581805_131799660969240796_n.jpg?oh=321518e7144a977824d6826918cdba1d&oe=56A6BFA2):
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xal1/v/t1.0-9/11990478_10206529348305681_1376537911152428650_n.jpg?oh=6bf90eaa29dc5bd04bad99e0a35d3c0c&oe=565CF049&__gda__=1450102968_50c7c0a35048165fbfcf1abb2696305b):
+![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t1.0-9/12002790_10206529348225679_8437118752465236700_n.jpg?oh=07f2f36f4978aaca73d5b3ace47d3621&oe=56689F9B):
+![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11144991_10206529348705691_5357196732054046397_n.jpg?oh=51531f91705d0308885815240c489e10&oe=5699A7C5&__gda__=1449099745_613e20cf3895848aef4647bfe4dfe639):
+![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/12033082_10206529348505686_3976821652422587942_n.jpg?oh=d974636c7e0c0d8a1b3ba11e613a6e62&oe=5661291B):
 
 ***
 #5.  HERRAMIENTAS
