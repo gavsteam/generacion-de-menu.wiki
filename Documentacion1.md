@@ -37,7 +37,7 @@
 
 ***
 ###5.  HERRAMIENTAS
->#SqlServer2012.
+#SqlServer2012
 >SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) de Microsoft que está diseñado para el entorno empresarial. SQL Server se ejecuta en T-SQL (Transact -SQL), un conjunto de extensiones de programación de Sybase y Microsoft que añaden varias características a SQL estándar, incluyendo control de transacciones, excepción y manejo de errores, procesamiento fila, así como variables declaradas.
 
 >Visual Studio 2013 (Windows Form).
