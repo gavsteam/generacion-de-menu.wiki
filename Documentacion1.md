@@ -1,7 +1,7 @@
 ***
-##GENERACION DE MENU
+#GENERACION DE MENU
 ***
-###1. INTRODUCCION
+##1. INTRODUCCION
 >La materia Taller de Base de Datos de la Universidad Adventista de Bolivia se propuso la necesidad elaborar Sistemas de Información para administración de los servicios de la franquicia de comida rápida Pollos Kingdom en su sucursal de la ciudad de Cochabamba. Desde el comienzo  se tuvo la idea clara de que dentro del proyecto se debía incluir todos los aspectos que se verán dentro de la materia durante el semestre aportando así cada grupo un módulo de sistema para la franquicia.
 
 >En el presente proyecto se tomará como caso de estudio el proceso que se realiza para la generación de menús. En la problemática se encuentra la creación de menús de acuerdo al administrador de la empresa Kingdom como así también del cliente que desea variedad y no solo lo que está en el mostrador del restaurant.
@@ -10,23 +10,23 @@
 
 .
 ***
-###2. EQUIPO DE TRABAJO
+#2. EQUIPO DE TRABAJO
 2.1 DESARROLLADORES: Vivian Paye,Abiagil Quelca,Gabriela Hurtado,Alfredo Paucara
 2.2 SCRUM MASTER:    Gabriela Hurtado
 2.3 PRODUCTOWNER:    Alfredo Paucara 
 ***
-###3. REQUERIMIENTOS
+##3. REQUERIMIENTOS
 ###3.1 HISTORIAS DE USUARIO/CRITERIO DE ACEPTACION
 >https://trello.com/b/mZoyOehB/sistema-de-menu-kingdom
 ***
-###4. DISEÑO
-###4.1 DIAGRAMA DE CASOS DE USO
+4. DISEÑO
+##4.1 DIAGRAMA DE CASOS DE USO
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpl1/v/t1.0-9/11988720_10206461981661557_3864853581092842909_n.jpg?oh=ed76bc0572b39ef38ffda4750d884441&oe=56A45C21):
 ***
 ###4.1 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
 ![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11209677_10206461930100268_6287732766202120076_n.jpg?oh=d165f6d2b8e0080ebab5b3b42fa56696&oe=5679AF99&__gda__=1449092444_da3c4a04620edf6ff5de8ede725d226a):
 
-###4.1 DIAGRAMA DE MODELO ENTIDAD RELACION
+##4.1 DIAGRAMA DE MODELO ENTIDAD RELACION
 ![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xlf1/v/t1.0-9/p235x165/11990599_10206461946620681_8660119093010167896_n.jpg?oh=8a033a269ba03db8b1cfaaae4d637b58&oe=5666B143&__gda__=1450803935_02156b97908f7132af4ba38470d6ba9f):
 
 ###4.1 DISEÑO DE INTERFAZ
@@ -36,28 +36,28 @@
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t1.0-9/11986475_10206461991581805_131799660969240796_n.jpg?oh=321518e7144a977824d6826918cdba1d&oe=56A6BFA2):
 
 ***
-###5.  HERRAMIENTAS
-#SqlServer2012
+#5.  HERRAMIENTAS
+###SqlServer2012
 >SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) de Microsoft que está diseñado para el entorno empresarial. SQL Server se ejecuta en T-SQL (Transact -SQL), un conjunto de extensiones de programación de Sybase y Microsoft que añaden varias características a SQL estándar, incluyendo control de transacciones, excepción y manejo de errores, procesamiento fila, así como variables declaradas.
 
-#Visual Studio 2013 (Windows Form).
+###Visual Studio 2013 (Windows Form).
 <Microsoft Visual Studio es un entorno (IDE, por sus siglas en inglés) para sistemas operativos Windows. Soporta múltiples lenguajes de programación tales como C++, C#, Visual Basic .NET, F#, Java, Python, Ruby, PHP; al igual que entornos de desarrollo web como ASP.NET MVC, Django, etc., a lo cual sumarle las nuevas capacidades online bajo Windows Azure en forma del editor Monaco.
 
-<Visual Studio permite a los desarrolladores crear aplicaciones, sitios y aplicaciones web, así como servicios web en cualquier entorno que soporte la plataforma .NET (a partir de la versión .NET 2002). Así se pueden crear aplicaciones que se comuniquen entre estaciones de trabajo, páginas web, dispositivos móviles, dispositivos embebidos, consolas, etc.
+##Visual Studio permite a los desarrolladores crear aplicaciones, sitios y aplicaciones web, así como servicios web en cualquier entorno que soporte la plataforma .NET (a partir de la versión .NET 2002). Así se pueden crear aplicaciones que se comuniquen entre estaciones de trabajo, páginas web, dispositivos móviles, dispositivos embebidos, consolas, etc.
 
->Embarcadero.
+###Embarcadero.
 
-#Trello.
+###Trello.
 <Trello,es un nuevo sistema creado para facilitar el trabajo y la colaboración entre miembros de un mismo grupo.
 
 <La idea es permitir que cualquier líder vea lo que está haciendo su equipo en un momento determinado, ofreciendo para ello un panel de información bastante completo e intuitivo.
 
-#GitHub.
+###GitHub.
 <GitHub es una forja (plataforma de desarrollo colaborativo) para alojar proyectos utilizando el sistema de control de versiones Git. Utiliza el framework Ruby on Rails por GitHub, Inc. (anteriormente conocida como Logical Awesome). Desde enero de 2010, GitHub opera bajo el nombre de GitHub, Inc. El código se almacena de forma pública, aunque también se puede hacer de forma privada, creando una cuenta de pago.
 
-#Balsamiq Mockups 3
+###Balsamiq Mockups 3
 <Balsamiq Mockups es una aplicación desarrollada con Flex y Adobe Air. La idea de ésta herramienta es facilitarnos el trabajo de armado de prototipos de nuestras páginas web (aunque podría usarse también para aplicaciones de escritorio sin mayor problema)
 
-###5.1 REPOSITORIO
+##5.1 REPOSITORIO
 >GitHub
 ###5.1 OTROS
