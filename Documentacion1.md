@@ -12,8 +12,11 @@
 ***
 #2. EQUIPO DE TRABAJO
 <2.1 DESARROLLADORES: Vivian Paye,Abiagil Quelca,Gabriela Hurtado,Alfredo Paucara
+
 <2.2 SCRUM MASTER:    Gabriela Hurtado
+
 <2.3 PRODUCTOWNER:    Alfredo Paucara 
+
 ***
 ##3. REQUERIMIENTOS
 ###3.1 HISTORIAS DE USUARIO/CRITERIO DE ACEPTACION
