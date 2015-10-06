@@ -27,7 +27,7 @@
 ![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xla1/v/t1.0-9/12039441_10206529045938122_1666805311000149067_n.jpg?oh=8ff9776533c58deecb1f04ab58f58cbb&oe=569EB45F&__gda__=1454002313_ac8d49566c292460f1128a32fd253f25):
 
 ###4.2 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
-![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11209677_10206461930100268_6287732766202120076_n.jpg?oh=d165f6d2b8e0080ebab5b3b42fa56696&oe=5679AF99&__gda__=1449092444_da3c4a04620edf6ff5de8ede725d226a):
+![](https://www.facebook.com/photo.php?fbid=10204160246241267&set=gm.970673116325599&type=3&theater):
 
 ###4.3 DIAGRAMA DE MODELO ENTIDAD RELACION
 ![](https://www.facebook.com/photo.php?fbid=10204160246241267&set=gm.970673116325599&type=3&theater):
