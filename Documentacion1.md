@@ -30,7 +30,7 @@
 ![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xtp1/v/t1.0-9/11209677_10206461930100268_6287732766202120076_n.jpg?oh=d165f6d2b8e0080ebab5b3b42fa56696&oe=5679AF99&__gda__=1449092444_da3c4a04620edf6ff5de8ede725d226a):
 
 ###4.3 DIAGRAMA DE MODELO ENTIDAD RELACION
-![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/11150957_10206529152020774_1404466377701980269_n.jpg?oh=e958301a9a42f02525e2361f96b19412&oe=566B9B4D):
+![](https://www.facebook.com/photo.php?fbid=10204160246241267&set=gm.970673116325599&type=3&theater):
 
 ###4.4 DISEÑO DE INTERFAZ
 
