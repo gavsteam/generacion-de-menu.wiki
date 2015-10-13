@@ -24,7 +24,7 @@
 
 ###4. DISEÑO
 ###4.1 DIAGRAMA DE CASOS DE USO
-![](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xla1/v/t1.0-9/12039441_10206529045938122_1666805311000149067_n.jpg?oh=8ff9776533c58deecb1f04ab58f58cbb&oe=569EB45F&__gda__=1454002313_ac8d49566c292460f1128a32fd253f25):
+![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11168866_10206697345065495_4153599291066284646_n.jpg?oh=6cfc2e441711dee7c8e5028e90372c5b&oe=56CBAF06&__gda__=1452859513_51b3c444dc7850bb029669566e60d26a):
 
 ###4.2 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
 ![](https://www.facebook.com/photo.php?fbid=10204160246241267&set=gm.970673116325599&type=3&theater):
