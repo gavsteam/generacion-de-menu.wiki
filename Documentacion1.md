@@ -27,7 +27,7 @@
 ![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11168866_10206697345065495_4153599291066284646_n.jpg?oh=6cfc2e441711dee7c8e5028e90372c5b&oe=56CBAF06&__gda__=1452859513_51b3c444dc7850bb029669566e60d26a):
 
 ###4.2 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
-![](https://www.facebook.com/photo.php?fbid=10204160246241267&set=gm.970673116325599&type=3&theater):
+![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xft1/v/t1.0-9/11209677_10206461930100268_6287732766202120076_n.jpg?oh=c5a60b60e3aee3a6be787b87618542d1&oe=56F05699&__gda__=1459121515_78e7a53d6360df18ba5ecb839091eb85):
 
 ###4.3 DIAGRAMA DE MODELO ENTIDAD RELACION
 ![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/12096033_10204160246241267_408249321182887559_n.jpg?oh=7869e11c6f0d24cf0f8b8fb5e1c70a9c&oe=5691E025&__gda__=1456231128_125a7897e166b38636baa4a313c56a9f):
@@ -38,9 +38,12 @@
 ![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/12290660_10204351280657008_1713318980_o.jpg?oh=bc57516069cd19546ddc3ca74f4342d1&oe=565918CD&__gda__=1448669916_8d883373c9da4439bded899acc24d6eb):
 ###4.4.2 Interfaz de proveedores
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfp1/v/l/t35.0-12/12315089_10204351283617082_1979818882_o.jpg?oh=b1a7ba472ea66297385d4e786239f373&oe=565A15A7):
-4.4.3 Interfaz mostrar insumos
+###4.4.3 Interfaz mostrar insumos
 ![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfa1/v/t35.0-12/12314823_10204351289777236_94215318_o.jpg?oh=0aa38bb849e372f5cee3efca437ecd0f&oe=5659F496&__gda__=1448677429_c86727be0005a421e59ac18cf7bf81ee):
 ![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfp1/v/t35.0-12/12315243_10204351292177296_1227345354_o.jpg?oh=550629f6cb6303e3958b7c65ebf2480e&oe=565A314A&__gda__=1448738335_70daa37f4078554adf974906786934f1):
+###4.4.4 Interfaz de Generacion de Menu - Almacen 
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xpt1/v/t35.0-12/12311859_10204351304457603_46425110_o.jpg?oh=f53a51b3c9edab978900e4acb85bd27f&oe=5658F1BA&__gda__=1448675913_d7f9dfa8e83339a55d894deaa81c6ef4):
+![](https://fbcdn-sphotos-f-a.akamaihd.net/hphotos-ak-xfp1/v/t35.0-12/12311848_10204351308297699_1337675113_o.jpg?oh=b2ba87dc9485adb42e2f6f7e6e0d4c59&oe=56591682&__gda__=1448745879_4ef87a92509cb9d86421390b5d82408e):
 ***
 #5.  HERRAMIENTAS
 ###SqlServer2012
