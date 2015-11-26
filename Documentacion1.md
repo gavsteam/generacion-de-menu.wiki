@@ -33,9 +33,10 @@
 ![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xta1/v/t1.0-9/12096033_10204160246241267_408249321182887559_n.jpg?oh=7869e11c6f0d24cf0f8b8fb5e1c70a9c&oe=5691E025&__gda__=1456231128_125a7897e166b38636baa4a313c56a9f):
 
 ###4.4 DISEÑO DE INTERFAZ
-
+###4.4.1 Interfaz de administrador de usuarios
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/12313906_10206943930170171_8595393192476534094_n.jpg?oh=0b9489115f09ebd41bb4f856d0f8394f&oe=56EFA456):
-![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t1.0-9/12002790_10206529348225679_8437118752465236700_n.jpg?oh=07f2f36f4978aaca73d5b3ace47d3621&oe=56689F9B):
+![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/12290660_10204351280657008_1713318980_o.jpg?oh=bc57516069cd19546ddc3ca74f4342d1&oe=565918CD&__gda__=1448669916_8d883373c9da4439bded899acc24d6eb):
+###4.4.2 Interfaz de proveedores
 ![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11144991_10206529348705691_5357196732054046397_n.jpg?oh=51531f91705d0308885815240c489e10&oe=5699A7C5&__gda__=1449099745_613e20cf3895848aef4647bfe4dfe639):
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/12033082_10206529348505686_3976821652422587942_n.jpg?oh=d974636c7e0c0d8a1b3ba11e613a6e62&oe=5661291B):
 
