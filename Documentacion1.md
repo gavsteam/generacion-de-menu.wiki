@@ -34,7 +34,7 @@
 
 ###4.4 DISEÑO DE INTERFAZ
 
-![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xal1/v/t1.0-9/11990478_10206529348305681_1376537911152428650_n.jpg?oh=6bf90eaa29dc5bd04bad99e0a35d3c0c&oe=565CF049&__gda__=1450102968_50c7c0a35048165fbfcf1abb2696305b):
+![](https://www.facebook.com/photo.php?fbid=10206943930170171&set=gm.992217974171113&type=3&theater):
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfl1/v/t1.0-9/12002790_10206529348225679_8437118752465236700_n.jpg?oh=07f2f36f4978aaca73d5b3ace47d3621&oe=56689F9B):
 ![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11144991_10206529348705691_5357196732054046397_n.jpg?oh=51531f91705d0308885815240c489e10&oe=5699A7C5&__gda__=1449099745_613e20cf3895848aef4647bfe4dfe639):
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/12033082_10206529348505686_3976821652422587942_n.jpg?oh=d974636c7e0c0d8a1b3ba11e613a6e62&oe=5661291B):
