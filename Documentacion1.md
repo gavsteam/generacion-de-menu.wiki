@@ -37,9 +37,10 @@
 ![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/12313906_10206943930170171_8595393192476534094_n.jpg?oh=0b9489115f09ebd41bb4f856d0f8394f&oe=56EFA456):
 ![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/12290660_10204351280657008_1713318980_o.jpg?oh=bc57516069cd19546ddc3ca74f4342d1&oe=565918CD&__gda__=1448669916_8d883373c9da4439bded899acc24d6eb):
 ###4.4.2 Interfaz de proveedores
-![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xtf1/v/t1.0-9/11144991_10206529348705691_5357196732054046397_n.jpg?oh=51531f91705d0308885815240c489e10&oe=5699A7C5&__gda__=1449099745_613e20cf3895848aef4647bfe4dfe639):
-![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/12033082_10206529348505686_3976821652422587942_n.jpg?oh=d974636c7e0c0d8a1b3ba11e613a6e62&oe=5661291B):
-
+![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xfp1/v/l/t35.0-12/12315089_10204351283617082_1979818882_o.jpg?oh=b1a7ba472ea66297385d4e786239f373&oe=565A15A7):
+4.4.3 Interfaz mostrar insumos
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfa1/v/t35.0-12/12314823_10204351289777236_94215318_o.jpg?oh=0aa38bb849e372f5cee3efca437ecd0f&oe=5659F496&__gda__=1448677429_c86727be0005a421e59ac18cf7bf81ee):
+![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfp1/v/t35.0-12/12315243_10204351292177296_1227345354_o.jpg?oh=550629f6cb6303e3958b7c65ebf2480e&oe=565A314A&__gda__=1448738335_70daa37f4078554adf974906786934f1):
 ***
 #5.  HERRAMIENTAS
 ###SqlServer2012
