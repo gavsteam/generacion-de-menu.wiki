@@ -24,7 +24,7 @@ https://trello.com/b/mZoyOehB/sistema-de-menu-kingdom
 
 ###4. DISEÑO
 ###4.1 DIAGRAMA DE CASOS DE USO
-![](https://fbcdn-sphotos-a-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/11168866_10206697345065495_4153599291066284646_n.jpg?oh=6cfc2e441711dee7c8e5028e90372c5b&oe=56CBAF06&__gda__=1452859513_51b3c444dc7850bb029669566e60d26a):
+![](https://scontent-mia1-1.xx.fbcdn.net/hphotos-xft1/v/t1.0-9/11988720_10206461981661557_3864853581092842909_n.jpg?oh=4d1e76abec5c8e7132da05097b570445&oe=571B0321):
 
 ###4.2 DIAGRAMA DE MODELO DE NEGOCIO ALTERNATIVO
 ![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xft1/v/t1.0-9/11209677_10206461930100268_6287732766202120076_n.jpg?oh=c5a60b60e3aee3a6be787b87618542d1&oe=56F05699&__gda__=1459121515_78e7a53d6360df18ba5ecb839091eb85):
