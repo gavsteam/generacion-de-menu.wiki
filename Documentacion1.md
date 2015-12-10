@@ -11,11 +11,11 @@ El Equipo de Trabajo “GAVS TEAM”, para elaboración del proyecto, utilizará
 
 ***
 ###2. EQUIPO DE TRABAJO
-###2.1 DESARROLLADORES: Vivian Paye,Abiagil Quelca,Gabriela Hurtado,Alfredo Paucara
+####2.1 DESARROLLADORES: Vivian Paye, Abigail Quelca, Gabriela Hurtado, Alfredo Paucara
 
-###2.2 SCRUM MASTER:    Gabriela Hurtado
+####2.2 SCRUM MASTER:    Gabriela Hurtado
 
-###2.3 PRODUCTOWNER:    Alfredo Paucara 
+####2.3 PRODUCTOWNER:    Alfredo Paucara 
 
 ***
 ###3. REQUERIMIENTOS
@@ -47,29 +47,29 @@ https://trello.com/b/mZoyOehB/sistema-de-menu-kingdom
 ***
 ###5.  HERRAMIENTAS
 ###SqlServer2012
->SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) de Microsoft que está diseñado para el entorno empresarial. SQL Server se ejecuta en T-SQL (Transact -SQL), un conjunto de extensiones de programación de Sybase y Microsoft que añaden varias características a SQL estándar, incluyendo control de transacciones, excepción y manejo de errores, procesamiento fila, así como variables declaradas.
+SQL Server es un sistema de gestión de bases de datos relacionales (RDBMS) de Microsoft que está diseñado para el entorno empresarial. SQL Server se ejecuta en T-SQL (Transact -SQL), un conjunto de extensiones de programación de Sybase y Microsoft que añaden varias características a SQL estándar, incluyendo control de transacciones, excepción y manejo de errores, procesamiento fila, así como variables declaradas.
 
 ###Visual Studio 2013 (Windows Form).
-<Microsoft Visual Studio es un entorno (IDE, por sus siglas en inglés) para sistemas operativos Windows. Soporta múltiples lenguajes de programación tales como C++, C#, Visual Basic .NET, F#, Java, Python, Ruby, PHP; al igual que entornos de desarrollo web como ASP.NET MVC, Django, etc., a lo cual sumarle las nuevas capacidades online bajo Windows Azure en forma del editor Monaco.
+Microsoft Visual Studio es un entorno (IDE, por sus siglas en inglés) para sistemas operativos Windows. Soporta múltiples lenguajes de programación tales como C++, C#, Visual Basic .NET, F#, Java, Python, Ruby, PHP; al igual que entornos de desarrollo web como ASP.NET MVC, Django, etc., a lo cual sumarle las nuevas capacidades online bajo Windows Azure en forma del editor Monaco.
 
 ###Visual Studio 
-<Permite a los desarrolladores crear aplicaciones, sitios y aplicaciones web, así como servicios web en cualquier entorno que soporte la plataforma .NET (a partir de la versión .NET 2002). Así se pueden crear aplicaciones que se comuniquen entre estaciones de trabajo, páginas web, dispositivos móviles, dispositivos embebidos, consolas, etc.
+Permite a los desarrolladores crear aplicaciones, sitios y aplicaciones web, así como servicios web en cualquier entorno que soporte la plataforma .NET (a partir de la versión .NET 2002). Así se pueden crear aplicaciones que se comuniquen entre estaciones de trabajo, páginas web, dispositivos móviles, dispositivos embebidos, consolas, etc.
 
 ###Embarcadero.
-<ER/Studio Data Architect (o EMBARCADERO),es un software de creación de tablas para bases de datos, permite modelar de manera sencilla y amigable las tablas a utilizarse en las diferentes plataformas de bases de datos, también es una herramienta que permite realizar normalizaciones en tablas.
+ER/Studio Data Architect (o EMBARCADERO),es un software de creación de tablas para bases de datos, permite modelar de manera sencilla y amigable las tablas a utilizarse en las diferentes plataformas de bases de datos, también es una herramienta que permite realizar normalizaciones en tablas.
 
 ###Trello.
-<Trello,es un nuevo sistema creado para facilitar el trabajo y la colaboración entre miembros de un mismo grupo.
+Trello, es un nuevo sistema creado para facilitar el trabajo y la colaboración entre miembros de un mismo grupo.
 
-<La idea es permitir que cualquier líder vea lo que está haciendo su equipo en un momento determinado, ofreciendo para ello un panel de información bastante completo e intuitivo.
+La idea es permitir que cualquier líder vea lo que está haciendo su equipo en un momento determinado, ofreciendo para ello un panel de información bastante completo e intuitivo.
 
 ###GitHub.
-<GitHub es una forja (plataforma de desarrollo colaborativo) para alojar proyectos utilizando el sistema de control de versiones Git. Utiliza el framework Ruby on Rails por GitHub, Inc. (anteriormente conocida como Logical Awesome). Desde enero de 2010, GitHub opera bajo el nombre de GitHub, Inc. El código se almacena de forma pública, aunque también se puede hacer de forma privada, creando una cuenta de pago.
+GitHub es una forja (plataforma de desarrollo colaborativo) para alojar proyectos utilizando el sistema de control de versiones Git. Utiliza el framework Ruby on Rails por GitHub, Inc. (anteriormente conocida como Logical Awesome). Desde enero de 2010, GitHub opera bajo el nombre de GitHub, Inc. El código se almacena de forma pública, aunque también se puede hacer de forma privada, creando una cuenta de pago.
 
 ###Balsamiq Mockups 3
-<Balsamiq Mockups es una aplicación desarrollada con Flex y Adobe Air. La idea de ésta herramienta es facilitarnos el trabajo de armado de prototipos de nuestras páginas web (aunque podría usarse también para aplicaciones de escritorio sin mayor problema)
+Balsamiq Mockups es una aplicación desarrollada con Flex y Adobe Air. La idea de ésta herramienta es facilitarnos el trabajo de armado de prototipos de nuestras páginas web (aunque podría usarse también para aplicaciones de escritorio sin mayor problema)
 
 ###5.1 REPOSITORIO
->GitHub. Es una plataforma de desarrollo colaborativo de software para alojar proyectos utilizando el sistema de control de versiones Git. Aloja repositorios de código y brinda herramientas muy útiles para el trabajo en equipo, dentro de un proyecto.
+GitHub. Es una plataforma de desarrollo colaborativo de software para alojar proyectos utilizando el sistema de control de versiones Git. Aloja repositorios de código y brinda herramientas muy útiles para el trabajo en equipo, dentro de un proyecto.
 
 ###5.1 OTROS
